@@ -10,13 +10,13 @@ Once you have your desired package installed, it will be active in your solution
 Each implementation has an event to bind to called `ContainerBuilding` which is used to modify the container. Here's the different ones for each container:
 
 ```cs
-//Autofac
+// Autofac
 AutofacStartup.ContainerBuilding  += (sender, args) => {};
 
-//LightInject
+// LightInject
 LightInjectStartup.ContainerBuilding  += (sender, args) => {};
 
-//Unity
+// Unity
 UnityStartup.ContainerBuilding  += (sender, args) => {};
 ```
 
