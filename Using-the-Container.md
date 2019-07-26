@@ -84,3 +84,7 @@ public class TestController : SurfaceController
     }
 }
 ```
+
+## More info
+
+See blog post https://shazwazza.com/post/easily-setup-your-umbraco-installation-with-ioc-dependency-injection/
