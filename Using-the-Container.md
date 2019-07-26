@@ -1,4 +1,4 @@
-Once you’ve got your desired package installed, it will be active in your solution (unless you disable it via config). At this stage you’ll want to add your own bits to the container, so here’s how you do that:
+Once you have your desired package installed, it will be active in your solution (unless you disable it via config). At this stage you'll want to add your own bits to the container, so here's how you do that:
 
 * Create a custom Umbraco ApplicationEventHandler
 * Override ApplicationInitialized – we do this in this phase to bind to the container event before the container is built which occurs in the ApplicationStarted phase
