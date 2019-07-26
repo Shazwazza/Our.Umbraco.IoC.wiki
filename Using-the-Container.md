@@ -5,6 +5,21 @@ Once you have your desired package installed, it will be active in your solution
 * Bind to the container event
 * add any custom services you want to the container
 
+## Container Events
+
+Each implementation has an event to bind to called `ContainerBuilding` which is used to modify the container. Here's the different ones for each container:
+
+```cs
+//Autofac
+AutofacStartup.ContainerBuilding  += (sender, args) => {};
+
+//LightInject
+LightInjectStartup.ContainerBuilding  += (sender, args) => {};
+
+//Unity
+UnityStartup.ContainerBuilding  += (sender, args) => {};
+```
+
 ## Example
 
 Here’s a full working example showing various techniques and includes the syntax for Autofac. In this example we’re registering a IServerInfoService as a request scoped object since it requires an HttpRequestBase. _NOTE: That the basic web objects are already registered in the containers (such as HttpContextBase, HttpRequestBase, etc…)_
